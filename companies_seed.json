@@ -1,0 +1,12 @@
+[
+  {"name": "Сбербанк",       "hh_id": 3529,  "url": "https://hh.ru/employer/3529"},
+  {"name": "Яндекс",         "hh_id": 1740,  "url": "https://hh.ru/employer/1740"},
+  {"name": "Ozon",           "hh_id": 2180,  "url": "https://hh.ru/employer/2180"},
+  {"name": "Авито",          "hh_id": 84585, "url": "https://hh.ru/employer/84585"},
+  {"name": "Т-Банк",         "hh_id": 78638, "url": "https://hh.ru/employer/78638"},
+  {"name": "Wildberries",    "hh_id": 87021, "url": "https://hh.ru/employer/87021"},
+  {"name": "VK (ВКонтакте)", "hh_id": 15478, "url": "https://hh.ru/employer/15478"},
+  {"name": "МТС",            "hh_id": 3776,  "url": "https://hh.ru/employer/3776"},
+  {"name": "Ростелеком",     "hh_id": 2748,  "url": "https://hh.ru/employer/2748"},
+  {"name": "Газпромбанк",    "hh_id": 3388,  "url": "https://hh.ru/employer/3388"}
+]
